@@ -1,0 +1,30 @@
+{
+  "Tailwind Lit Element": {
+    "prefix": "newtw",
+    "body": [
+      "import { html } from \"lit\";",
+      "import { customElement } from \"lit/decorators.js\";",
+      "import { TailwindElement } from \"./shared/tailwind.element.ts\"; ",
+      "",
+      "@customElement(\"${1:my-element}\")",
+      "export class ${2:MyElement} extends TailwindElement() {",
+      "  connectedCallback() {",
+      "    super.connectedCallback(); ",
+      "  }",
+      "",
+      "  render() {",
+      "    return html`",
+      "       $0",
+      "    `;",
+      "  }",
+      "}",
+      "",
+      "declare global {",
+      "  interface HTMLElementTagNameMap {",
+      "    \"${1:my-element}\": ${2:MyElement};",
+      "  }",
+      "}"
+    ],
+    "description": "Creates a basic Lit Element with Tailwind CSS integration."
+  }
+}

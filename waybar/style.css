@@ -1,0 +1,117 @@
+@import "/home/david/.config/waybar/macchiato.css";
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    padding: 1px;
+}
+
+window#waybar {
+    background: rgba(24, 25, 38, 0.5);
+}
+
+tooltip {
+    background: rgba(43, 48, 59, 0.5);
+    border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+    color: white;
+}
+
+#workspaces button {
+    padding: 0px 8px;
+    color: @blue;
+    font-weight: bold;
+}
+
+#workspaces button.active {
+    background: @surface0;
+    color: @text;
+}
+
+#workspaces button:hover {
+    box-shadow: none;
+    text-shadow: none;
+    color: @text;
+    background: @overlay0;
+}
+
+#clock {
+    background-color: @surface0;
+    color: @text;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#memory {
+    background-color: @surface0;
+    color: @text;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#temperature {
+    background-color: @surface0;
+    color: @text;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#network.disconnected {
+    color: @red;
+    color: @text;
+    padding: 0 10px;
+}
+
+#network {
+    background-color: @lavender;
+    color: @base;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#pulseaudio-slider slider {
+    min-height: 0px;
+    min-width: 0px;
+    opacity: 0;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+#pulseaudio-slider trough {
+    min-height: 2px;
+    min-width: 80px;
+    background-color: @crust;
+}
+#pulseaudio-slider highlight {
+    min-width: 10px;
+    background-color: @mauve;
+}
+
+#pulseaudio {
+    background: @lavender;
+    color: @base;
+    min-width: 60px;
+    font-weight: bold;
+}
+
+#bluetooth {
+    font-weight: bold;
+    background-color: @rosewater;
+    padding: 0 10px;
+}
+
+#cpu {
+    color: @pink;
+    padding: 0 10px;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
